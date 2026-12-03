@@ -1,0 +1,38 @@
+[
+  {
+    "title": "NASA · Venus Facts",
+    "url": "https://science.nasa.gov/venus/venus-facts/",
+    "passage": "Venus is the hottest planet in our solar system, with surface temperatures about 872 degrees Fahrenheit (467 Celsius).",
+    "quality": 90
+  },
+  {
+    "title": "ESA · Venusian geography",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/venus-express/venusian-geography",
+    "passage": "Venus’s surface is indeed the hottest in the Solar System.",
+    "quality": 90
+  },
+  {
+    "title": "NASA · Mars Facts",
+    "url": "https://science.nasa.gov/mars/facts/",
+    "passage": "Mars has two small moons, Phobos and Deimos, that may be captured asteroids.",
+    "quality": 90
+  },
+  {
+    "title": "ESA · Ten things you did not know about Mars: Moons",
+    "url": "https://www.esa.int/media/ten-things-you-did-not-know-about-mars-10-moons",
+    "passage": "Mars has two moons, Phobos and Deimos, but no one can say for sure where they came from.",
+    "quality": 90
+  },
+  {
+    "title": "NASA · Moon Facts",
+    "url": "https://science.nasa.gov/moon/facts/",
+    "passage": "The Moon has a very thin and tenuous atmosphere called an exosphere. It is not breathable.",
+    "quality": 90
+  },
+  {
+    "title": "NASA · Sun Facts",
+    "url": "https://science.nasa.gov/sun/facts/",
+    "passage": "Our Sun is a medium-sized star with a radius of about 435,000 miles (700,000 kilometers).",
+    "quality": 90
+  }
+]
